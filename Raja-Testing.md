@@ -1,0 +1,1 @@
+Penumatsa Venkata Ramaraju known professionally as PVR Raja, is an Indian music composer, record producer, songwriter and guitarist who works in Telugu cinema. He is nicknamed "Short films Maestro" and "Ilaiyaraaja of Short films". He initially composed music for over 250 Short films and Independent films
